@@ -13,6 +13,7 @@ A small list of tools for building and shipping websites.
 - [Hugo](https://gohugo.io) - A fast static site generator.
 
 ## App tools
+- [Appfly](https://appfly.dev) - A browser app that helps app developers prepare assets for app releases.
 
 - [Capacitor](https://capacitorjs.com) - Turn a web app into a native app.
 - [PWABuilder](https://www.pwabuilder.com) - Package a web app for app stores.
